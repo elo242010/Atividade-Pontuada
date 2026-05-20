@@ -1,0 +1,11 @@
+body{
+    text-align: center;
+    margin-top: 50px;
+}
+
+#semaforo{
+    width: 100px;
+    height: 100px;
+    background: gray;
+    margin: 20px auto;
+}

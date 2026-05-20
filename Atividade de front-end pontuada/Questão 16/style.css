@@ -1,0 +1,10 @@
+body{
+    text-align: center;
+    margin-top: 50px;
+    font-size: 30px;
+}
+
+#notificacoes{
+    display: none;
+    margin-top: 20px;
+}

@@ -1,0 +1,14 @@
+body{
+    text-align: center;
+    transition: 0.5s;
+}
+
+.dark{
+    background: black;
+    color: white;
+}
+
+.dark button{
+    background: gray;
+    color: white;
+}
